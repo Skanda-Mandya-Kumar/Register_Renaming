@@ -2,6 +2,18 @@
 
 Educational CPU microarchitecture simulator with independent C++17 and Python implementations.
 
+## Motivation
+
+While exploring out-of-order execution, I found it interesting that instructions can appear dependent just because they reuse a register name. I wanted to understand how hardware separates those false dependencies from real ones.
+
+## Problem Statement
+
+WAR and WAW hazards restrict scheduling; physical registers must also be reclaimed and recovered safely.
+
+## Project Objectives
+
+Explore mapping tables, free lists, retirement and rollback.
+
 ## Architecture
 
 ```mermaid
